@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja Rei do 25</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <div class="logo"> Rei do 25 🛍️</div>
+<div class="search-box">
+  <input type="text" id="search" placeholder="Buscar produtos...">
+  <button onclick="searchProducts()">🔍</button>
+</div>
+
+    <div class="info">
+      
+    </div>
+
+  </header>
+  
+  <section class="hero">
+   
+  <!-- CATEGORIAS -->
+<nav class="categories">
+ <button onclick="filterCategory('todos')">Todos</button>
+ <button onclick="filterCategory('eletronicos')">Eletrônicos</button>
+ <button onclick="filterCategory('roupas')">Roupas</button>
+ <button onclick="filterCategory('acessorios')"> Acessórios de cozinha </button>
+ 
+</nav>
+ 
+
+  <!-- HERO -->
+
+  <!-- PRODUTOS -->
+  <section class="products">
+
+    <!-- ELETRÔNICOS -->
+    <div class="category">
+      <h2 class="card" data-category="eletronicos">Eletrônicos</h2>
+
+      <div class="grid">
+        <div class="card" data-category="eletronicos">
+          <img src="assents/04.jpeg">
+          <h3>Lâmpada giratória</h3>
+          <p>R$ 25,00</p>
+          <span>Disponível na loja</span>
+        </div>
+
+        <div class="card" data-category="eletronicos">
+          <img src="assents/12.jpeg">
+          <h3>Caixinha de som</h3>
+          <p>R$ 25,00</p>
+          <span>Disponível na loja</span>
+        </div>
+
+        <div class="card" data-category="eletronicos">
+          <img src="assents/13.jpeg">
+          <h3>Caixinha de som Bluetooth</h3>
+          <p>R$ 25,00</p>
+          <span>Disponível na loja</span>
+        </div>
+
+        <div class="card" data-category="eletronicos">
+          <img src="assents/17.jpeg">
+          <h3>Carregador TV Box</h3>
+          <p>R$ 25,00</p>
+          <span>Disponível na loja</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROUPAS -->
+    <div class="category">
+      <h2 class="card" data-category="roupas">Roupas</h2>
+
+      <div class="grid">
+        <div class="card" data-category="roupas">
+          <img src="./assents/47.jpeg">
+          <h3>pijama Feminino infantil </h3>
+          <p>R$ 25,00</p>
+          <span>Disponível na loja</span>
+        </div>
+
+
+        <div class="card" data-category="roupas">
+          <img src="./assents/37.jpeg">
+          <h3>pijama Feminino infantil </h3>
+          <p>R$ 25,00</p>
+          <span>Disponível na loja</span>
+        </div>
+
+
+
+        <div class="card" data-category="roupas">
+          <img src="./assents/30.jpeg">
+          <h3> Top consert feminino adulto </h3>
+          <p>R$ 25,00</p>
+          <span>Disponível na loja</span>
+        </div>
+
+
+
+        <div class="card" data-category="roupas">
+          <img src="./assents/28.jpeg">
+          <h3> Short térmico masculino adulto </h3>
+          <p>R$ 25,00</p>
+          <span>Disponível na loja</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PROMOÇÕES -->
+    <div class="category">
+      <h2 class="card" data-category="acessorios"> Acessórios </h2>
+
+      <div class="grid">
+        <div class="card" data-category="acessorios">
+          <img src="assents/01.jpeg">
+          <h3></h3>
+          <p>R$ 25,00</p>
+          <span> disponivel na loja</span>
+        </div>
+
+        
+        <div class="card" data-category="acessorios">
+          <img src="assents/02.jpeg">
+          <h3> Cobre bolo </h3>
+          <p>R$ 25,00</p>
+          <span> disponivel na loja</span>
+        </div>
+
+
+       <div class="card" data-category="acessorios">
+          <img src="assents/05.jpeg">
+          <h3> Jogo de churrasco 2 peças </h3>
+          <p>R$ 25,00</p>
+          <span> disponivel na loja</span>
+        </div>
+
+       <div class="card" data-category="acessorios">
+          <img src="assents/08.jpeg">
+          <h3> porta azeite e vinagre </h3>
+          <p>R$ 25,00</p>
+          <span> disponivel na loja</span>
+        </div>
+
+
+
+      </div>
+    </div>
+
+  </section>
+
+
+  <footer>
+    <p>© 2026 Loja Rei do 25 - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script type="module" src="script.js"></script>
+</body>
+
+</html>
